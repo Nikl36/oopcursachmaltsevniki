@@ -17,3 +17,4 @@ CMakeUserPresets.json
 .vscode/
 .idea/
 contacts.db.txt
+build-qt/
