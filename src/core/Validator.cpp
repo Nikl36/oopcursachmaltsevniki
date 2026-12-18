@@ -108,7 +108,7 @@ bool Validator::isValidNamePart(const std::string& value, bool required) {
 bool Validator::isValidPhone(const std::string& phone) {
     std::string p = trim(phone);
     static const std::regex re(
-        R"(^(\+7|8)(\(812\)|812)(\d{7}|\d{3}-\d{2}-\d{2})$)"
+        R"(^(\+7|8)(\(\d{3}\)|\d{3})(\d{7}|\d{3}-\d{2}-\d{2})$)"
     );
     return std::regex_match(p, re);
 }
@@ -134,6 +134,6 @@ bool Validator::isValidBirthDate(const std::string& date) {
 
 bool Validator::isValidEmail(const std::string& email) {
     std::string norm = normalizeEmail(email);
-    static const std::regex re(R"(^[A-Za-z0-9]+@[A-Za-z0-9]+$)");
+    static const std::regex re(R"(^[A-Za-z0-9]+(\.[A-Za-z0-9]+)*@[A-Za-z0-9]+(\.[A-Za-z0-9]+)+$)");
     return std::regex_match(norm, re);
 }
