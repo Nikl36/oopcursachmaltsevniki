@@ -1,0 +1,10 @@
+[storage]
+type=file
+file_path=contacts.db.txt
+
+[postgres]
+host=127.0.0.1
+port=5432
+dbname=phonebook
+user=postgres
+password=postgres

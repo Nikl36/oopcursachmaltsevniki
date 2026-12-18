@@ -16,3 +16,5 @@ CMakeUserPresets.json
 *:Zone.Identifier:*
 .vscode/
 .idea/
+contacts.db.txt
+build-qt/
